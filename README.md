@@ -13,7 +13,7 @@ Resumo de tudo que foi aprendido nessas 5 aulas:
    
 5. Ensinando Fundamentos de Segurança ao GuardiAI: Criação da base de conhecimento SecurityBasics.md (abrangendo a Tríade CIA, riscos e boas práticas), atualização da persona e das diretrizes em AGENTS.md, e teste prático confirmando a postura investigativa e mentorada do GuardiAI.
 
-=================================MELHORIAS NO AGENT=====================================
+===================MELHORIAS NO AGENT===================
 
 1. Novas Skills de Comportamento (skills)
 
